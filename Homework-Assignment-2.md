@@ -1,3 +1,5 @@
+Homework assignment can be found in location /InClassPoject2/index.html
+
 Objective: 
 
 The objective of this project was to build a simple web application with the Bootstrap and AngularJS framework to show the Weather in a given US City for the next 5 hours.
