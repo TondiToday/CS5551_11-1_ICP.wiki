@@ -1,4 +1,4 @@
-Homework assignment can be found in location /InClassPoject2/index.html
+Homework assignment can be found in Github location https://github.com/TondiToday/CS5551_11-1_ICP/tree/master/InClassProject2/index.html
 
 Objective: 
 
