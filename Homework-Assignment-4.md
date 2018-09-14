@@ -4,7 +4,7 @@ First of all i altered the User name and Password (i did not add a screenshot bu
 
 Then i went ahead made changes to the Translate.xml file to allow add in buttons to sign out and to add spinners dropdown menus to choose the input and output language.
 
-[[https://github.com/TondiToday/CS5551_11-1_ICP/blob/master/ICP4_ChangesToTranslateHTML.PNG]]
+[[https://github.com/TondiToday/CS5551_11-1_ICP/blob/master/ICP4_ChangesTranslateHTML.PNG]]
 
 The corresponding JAVA can be seen below:
 
@@ -18,4 +18,4 @@ The spinner choice logic is decided in the String.XML file:
 
 This is the JAVA required to sign out:
 
-[[https://github.com/TondiToday/CS5551_11-1_ICP/blob/master/ICP4_ChangesToSignOut.PNG]]
+[[https://github.com/TondiToday/CS5551_11-1_ICP/blob/master/ICP4_ChangesSignOut.PNG]]
