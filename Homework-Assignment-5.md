@@ -14,7 +14,7 @@ And i also imported the following libraries
 
 However every time i ran the application and opened the Maps section, it would just open an empty version of Google Maps with no location marker and no origin. As seen below, or open with a location marker at the Google Headquarters (as seen in the video):
 
-[[https://github.com/TondiToday/CS5551_11-1_ICP/blob/master/ICP5_Image4.PNG]]
+[[https://github.com/TondiToday/CS5551_11-1_ICP/blob/master/ICP5_Image5.PNG]]
 
 There where no errors within the "Logcat" or "Run" which indicated anything and the only way to troubleshoot would have been to start from the beginning. Which was not possible due to time constraints.
 
