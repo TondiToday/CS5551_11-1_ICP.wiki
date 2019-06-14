@@ -1,4 +1,4 @@
-I could not complete homework assignment 5, as i was not able to figure out why code was not able to run. I managed to get the location marker to show up but it would always center at the Google Headquarters as opposed to my current location. I modified MyMapsActivity.java accordingly and updated the gradle scripts.
+I managed to get the location marker to show up but it would always center at the Google Headquarters as opposed to my current location. I modified MyMapsActivity.java accordingly and updated the gradle scripts.
 
 I altered onCreate, onMapReady and onLocationChanged to update a the Maps with the current location and marker as seen in the below images.
 
